@@ -1,0 +1,10 @@
+body{font:16px system-ui,sans-serif;background:#eef4f4;color:#14302f;margin:0}
+main{max-width:860px;margin:auto;padding:16px}
+nav{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+a{color:#0b6e6a}
+input,select,textarea,button{font:inherit;padding:7px;margin:3px;border:1px solid #9bb8b6;border-radius:5px}
+button{background:#0b6e6a;color:#fff;cursor:pointer}
+table{width:100%;border-collapse:collapse;background:#fff}
+td,th{border:1px solid #cbdcdb;padding:8px;text-align:left}
+.ic{display:inline}
+.hata{color:#a5343a;font-weight:bold}
