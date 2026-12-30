@@ -31,7 +31,7 @@ Hasta kayıt kartı, randevu takvimi ve tedavi geçmişi notları (ekleme, liste
 PDO prepared statements, `htmlspecialchars()`, `password_hash()`, CSRF belirteci ve sunucu tarafı doğrulama.
 
 ## Ekran Görüntüleri
-![Giriş](ekran/giris.png)
-![Hastalar](ekran/hastalar.png)
-![Randevular](ekran/randevular.png)
-![Tedavi geçmişi](ekran/tedavi.png)
+![Giriş](giris.png)
+![Hastalar](hastalar.png)
+![Randevular](randevular.png)
+![Tedavi geçmişi](tedavi.png)
